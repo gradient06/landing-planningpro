@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logiciel de planning EHPAD conforme — EHPAD Planning Pro</title>
+  <meta name="description" content="EHPAD Planning Pro construit, vérifie et ajuste les plannings de votre établissement en respectant le Code du travail. Ce qui prenait des jours se fait en minutes.">
+  <meta name="theme-color" content="#0C1824">
+  <link rel="canonical" href="https://www.planning360.fr/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230C1824'/%3E%3Crect x='5' y='10' width='4' height='12' rx='1' fill='%23C9A227'/%3E%3Crect x='11' y='10' width='4' height='12' rx='1' fill='%23C46A2B'/%3E%3Crect x='17' y='10' width='4' height='12' rx='1' fill='%233D5A80'/%3E%3Crect x='23' y='10' width='4' height='12' rx='1' fill='%231B7A4A'/%3E%3C/svg%3E">
+  <meta property="og:title" content="Vos plannings en règle. Vos soirées libérées.">
+  <meta property="og:description" content="Logiciel de planning EHPAD : contrôles Code du travail, roulements, remplacements, compteurs CP/RTT et export paie.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/bg-hero.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "EHPAD Planning Pro",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://www.planning360.fr/",
+    "description": "Logiciel de gestion des plannings pour EHPAD : génération de roulements, contrôles automatiques du Code du travail, gestion des remplacements, compteurs CP/RTT et export paie Berger-Levrault SALARI'OR.",
+    "offers": { "@type": "Offer", "availability": "https://schema.org/OnlineOnly" },
+    "provider": {
+      "@type": "Organization",
+      "name": "Open Consulting",
+      "email": "contact@open-consulting.biz",
+      "telephone": "+33486804142",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "207 Avenue de Peygros",
+        "addressLocality": "Peymeinade",
+        "postalCode": "06530",
+        "addressCountry": "FR"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Planning360, accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <i class="m"></i><i class="a"></i><i class="n"></i>
+        </span>
+        Planning<span>360</span>
+      </a>
+      <nav class="site-nav" id="siteNav" aria-label="Navigation principale">
+        <a href="#produit">Comment ça marche</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-signal header-cta" href="#contact">Démo 30&nbsp;min</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span class="sr-only">Menu</span>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Planning &amp; conformité · EHPAD français</p>
+          <h1>
+            Vos plannings en règle.<br>
+            Vos soirées <em>libérées.</em>
+          </h1>
+          <p class="lede">
+            EHPAD Planning Pro construit, vérifie et ajuste les plannings de votre établissement en respectant le Code du travail. Ce qui prenait des jours se fait en minutes.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-signal" href="#contact">Voir une démo de 30&nbsp;min</a>
+            <a class="text-link" href="#produit">Voir comment ça marche</a>
+          </div>
+          <p class="offer-line">Sans engagement. Sur vos roulements. On vous rappelle sous 24&nbsp;h.</p>
+          <ul class="trust">
+            <li>Conçu pour les EHPAD français</li>
+            <li>Code du travail · règles d’établissement (CCN)</li>
+            <li>Données hébergées en France</li>
+            <li>Conforme RGPD</li>
+          </ul>
+        </div>
+
+        <aside class="board" aria-label="Aperçu de la grille de planning">
+          <div class="board-chrome">
+            <span class="board-dots" aria-hidden="true"></span>
+            <span class="board-url">app.planning360.fr/planning</span>
+            <span class="board-meta">Semaine 3 · Service Soins</span>
+          </div>
+          <div class="board-legend">
+            <span><i class="swatch matin"></i>Matin 07–14</span>
+            <span><i class="swatch aprem"></i>Après-midi 14–21</span>
+            <span><i class="swatch nuit"></i>Nuit 21–07</span>
+            <span><i class="swatch repos"></i>Repos</span>
+          </div>
+          <div class="board-scroll">
+            <div class="week" role="table" aria-label="Grille hebdomadaire, 6 agents">
+              <div class="week-head" role="row">
+                <span class="agent-cell" role="columnheader">Agent</span>
+                <span role="columnheader">Lun</span>
+                <span role="columnheader">Mar</span>
+                <span role="columnheader">Mer</span>
+                <span role="columnheader">Jeu</span>
+                <span role="columnheader">Ven</span>
+                <span role="columnheader">Sam</span>
+                <span role="columnheader">Dim</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">S. Moreau <small>AS</small></span>
+                <span class="shift matin" title="Matin">M</span>
+                <span class="shift aprem" title="Après-midi">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift matin" title="Matin">M</span>
+                <span class="shift aprem" title="Après-midi">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift nuit" title="Nuit">N</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">A. Diallo <small>IDE</small></span>
+                <span class="shift nuit" title="Nuit 21:00–07:00">N</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift repos" title="Repos">R</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">C. Petit <small>AS</small></span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">M. Roux <small>IDE</small></span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift nuit" title="Nuit 21:00–07:00">N</span>
+                <span class="shift nuit" title="Nuit 21:00–07:00">N</span>
+                <span class="shift repos" title="Repos">R</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">L. Bernard <small>AS</small></span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift empty" title="Poste AS dimanche non pourvu">—</span>
+              </div>
+              <div class="week-row" role="row">
+                <span class="agent-cell" role="rowheader">T. Nguyen <small>ASH</small></span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift matin" title="Matin 07:00–14:00">M</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+                <span class="shift aprem" title="Après-midi 14:00–21:00">A</span>
+                <span class="shift repos" title="Repos">R</span>
+              </div>
+            </div>
+          </div>
+          <ul class="board-status">
+            <li class="ok">Repos de 11&nbsp;h respecté</li>
+            <li class="ok">Maximum 48&nbsp;h / semaine</li>
+            <li class="warn">Poste AS dimanche non pourvu</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="horizon" aria-hidden="true">
+        <span class="horizon-time">06:47</span>
+        <span class="horizon-line"></span>
+        <span class="horizon-label">Relève du matin</span>
+      </div>
+    </section>
+
+    <section class="constat" id="constat">
+      <div class="wrap constat-layout">
+        <div class="constat-copy">
+        <p class="kicker">Le constat</p>
+        <h2>Le planning des soignants ne devrait pas être <em>votre deuxième métier.</em></h2>
+        <p class="section-lead">
+          Dans la plupart des EHPAD, le planning se fait encore sous Excel ou sur papier. Chaque absence déclenche une cascade d’appels, chaque erreur de repos expose l’établissement. Et personne n’a de temps à perdre.
+        </p>
+        </div>
+        <figure class="constat-shot">
+          <img src="assets/bg-constat.jpg" width="1280" height="720" alt="Cadre de santé annotant un planning papier tard le soir, ordinateur ouvert à côté.">
+          <figcaption>Encore trop souvent : le planning se finit à la main, après le service.</figcaption>
+        </figure>
+      </div>
+      <div class="wrap">
+        <div class="stats">
+          <article class="stat">
+            <p class="stat-num">15–20&nbsp;h</p>
+            <p class="stat-label">par mois passées par un cadre de santé sur la gestion manuelle du planning</p>
+          </article>
+          <article class="stat">
+            <p class="stat-num">11&nbsp;h</p>
+            <p class="stat-label">de repos quotidien — signalé à chaque affectation, pas après coup</p>
+          </article>
+          <article class="stat">
+            <p class="stat-num">24&nbsp;h / 24</p>
+            <p class="stat-label">de présence qualifiée à assurer auprès des résidents, 365&nbsp;jours par an</p>
+          </article>
+        </div>
+        <div class="mid-cta">
+          <p>Une démo de 30&nbsp;minutes, sur vos cas concrets.</p>
+          <a class="btn btn-signal" href="#contact">Voir une démo de 30&nbsp;min</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="change" id="changement">
+      <div class="change-bg" aria-hidden="true"></div>
+      <div class="wrap">
+        <p class="kicker">Ce que ça change</p>
+        <h2>Du tableur raturé au planning <em>maîtrisé.</em></h2>
+        <div class="split">
+          <article class="before">
+            <p class="split-label">Avant</p>
+            <ul>
+              <li>Un fichier Excel par service, trois versions contradictoires</li>
+              <li>Les repos légaux vérifiés à l’œil, quand il reste du temps</li>
+              <li>Une heure de téléphone pour un arrêt du matin</li>
+              <li>Les compteurs de congés recalculés à la main chaque trimestre</li>
+            </ul>
+          </article>
+          <article class="after">
+            <p class="split-label">Après</p>
+            <ul>
+              <li>Un seul planning, à jour, accessible à toute l’équipe selon son rôle</li>
+              <li>Chaque affectation contrôlée automatiquement au moment où elle est posée</li>
+              <li>Des remplaçants classés, déjà filtrés (48&nbsp;h, 11&nbsp;h, qualification)</li>
+              <li>Des compteurs et une paie qui découlent du planning, sans ressaisie</li>
+            </ul>
+          </article>
+        </div>
+        <p class="change-close">
+          Même établissement, mêmes équipes, mêmes contraintes. Ce qui change, c’est le temps que vous y passez — <em>et la certitude d’être en règle.</em>
+        </p>
+      </div>
+    </section>
+
+    <section class="produit" id="produit">
+      <div class="wrap">
+        <p class="kicker">Le produit</p>
+        <h2>Un logiciel de planning pensé pour les EHPAD</h2>
+      </div>
+
+      <article class="scene">
+        <div class="wrap scene-grid">
+          <div class="scene-copy">
+            <p class="scene-tag">Conformité Code du travail, automatique</p>
+            <h3>Chaque affectation est vérifiée <em>avant d’exister.</em></h3>
+            <p>Onze règles de contrôle sont intégrées au cœur du planning. Le plafond de 48&nbsp;h, les chevauchements et les soldes CP/RTT bloquent l’enregistrement. Le repos de 11&nbsp;h et l’habilitation de nuit s’affichent en avertissement&nbsp;: vous voyez le risque, vous gardez la main. Vous pouvez aussi créer vos propres règles, adaptées à votre convention collective.</p>
+            <ul class="checks">
+              <li>Fini les erreurs de repos légal découvertes trop tard</li>
+              <li>Le risque prud’homal traité à la source, pas au tribunal</li>
+              <li>Des alertes claires&nbsp;: bloquant, avertissement, ou conforme</li>
+            </ul>
+          </div>
+          <div class="panel" aria-hidden="true">
+            <div class="panel-bar">
+              <span>app.planning360.fr/regles</span>
+              <span>11 règles · 5 bloquantes · 6 avert.</span>
+            </div>
+            <ul class="rules">
+              <li><span>Plafond 48&nbsp;h / semaine</span><b class="pill block">Bloquant</b></li>
+              <li><span>Chevauchement de vacations</span><b class="pill block">Bloquant</b></li>
+              <li><span>Solde CP / RTT</span><b class="pill block">Bloquant</b></li>
+              <li><span>Agent inactif</span><b class="pill block">Bloquant</b></li>
+              <li><span>Repos quotidien 11&nbsp;h</span><b class="pill warn">Avert.</b></li>
+              <li><span>Habilitation de nuit</span><b class="pill warn">Avert.</b></li>
+              <li><span>Heures contrat (35&nbsp;h)</span><b class="pill warn">Avert.</b></li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene scene-flip">
+        <div class="wrap scene-grid">
+          <div class="scene-copy">
+            <p class="scene-tag">Roulements soignants &amp; IA</p>
+            <h3>Un cycle défini une fois. Un planning généré <em>en un clic.</em></h3>
+            <p>Définissez vos roulements — Classique EHPAD, Panama 2-2-3, Cycle ANAP, Hospitalier — et affectez-les à vos agents. Le planning se génère pour tout un service, jours fériés inclus ou exclus, secteur par secteur. Le module de planning annuel assisté par IA propose une année à revoir en brouillon, avant toute publication&nbsp;: nuits, week-ends et fériés répartis équitablement.</p>
+            <ul class="checks">
+              <li>Des semaines de saisie remplacées par quelques minutes</li>
+              <li>Répartition équitable des nuits et des week-ends, mesurée agent par agent</li>
+              <li>Vous gardez la main&nbsp;: le planning reste en brouillon, invisible des équipes, jusqu’à sa publication</li>
+            </ul>
+          </div>
+          <div class="panel" aria-hidden="true">
+            <div class="panel-bar">
+              <span>app.planning360.fr/roulements</span>
+              <span>Bibliothèque</span>
+            </div>
+            <ul class="cycles">
+              <li>
+                <strong>Classique EHPAD</strong>
+                <span class="cycle-dots"><i class="matin"></i><i class="matin"></i><i class="matin"></i><i class="matin"></i><i class="matin"></i><i class="repos"></i><i class="repos"></i></span>
+                <em>3 sem.</em>
+              </li>
+              <li>
+                <strong>Panama 2-2-3</strong>
+                <span class="cycle-dots"><i class="matin"></i><i class="matin"></i><i class="repos"></i><i class="repos"></i><i class="nuit"></i><i class="nuit"></i><i class="nuit"></i></span>
+                <em>2-2-3</em>
+              </li>
+              <li>
+                <strong>Cycle ANAP</strong>
+                <span class="cycle-dots"><i class="aprem"></i><i class="aprem"></i><i class="aprem"></i><i class="repos"></i><i class="nuit"></i><i class="nuit"></i><i class="repos"></i></span>
+                <em>7 sem.</em>
+              </li>
+              <li>
+                <strong>Hospitalier Jour / Nuit</strong>
+                <span class="cycle-dots"><i class="matin"></i><i class="matin"></i><i class="aprem"></i><i class="aprem"></i><i class="nuit"></i><i class="repos"></i><i class="repos"></i></span>
+                <em>J / N</em>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene">
+        <div class="wrap scene-grid">
+          <div class="scene-copy">
+            <p class="scene-tag">Remplacements &amp; absences imprévues</p>
+            <h3>Un remplaçant trouvé <em>en secondes,</em> pas en une heure de téléphone.</h3>
+            <p>Un arrêt maladie tombe le matin même&nbsp;? Le logiciel parcourt votre vivier et ne propose que des candidats réellement mobilisables&nbsp;: qualification compatible, 48&nbsp;h et 11&nbsp;h déjà filtrés, disponibles ce jour-là. Ils sont classés par priorité du pool, heures déjà faites et même service. Vous assignez le bon.</p>
+            <ul class="checks">
+              <li>Un candidat hors 11&nbsp;h ou 48&nbsp;h n’apparaît pas dans la liste</li>
+              <li>Niveaux d’urgence automatiques&nbsp;: critique, élevé, modéré</li>
+              <li>Le cadre assigne. Le planning reste en brouillon jusqu’à publication</li>
+            </ul>
+          </div>
+          <div class="panel" aria-hidden="true">
+            <div class="panel-bar">
+              <span>app.planning360.fr/remplacements</span>
+              <span class="pill block">Urgence critique</span>
+            </div>
+            <div class="replace-head">
+              <p>Aide-soignante · Matin · Jeu. 16&nbsp;janv.</p>
+              <p>Pool soins · Service Soins · 07:00 – 14:00</p>
+            </div>
+            <ol class="candidates">
+              <li>
+                <span class="avatar">SM</span>
+                <span><strong>S. Moreau</strong><small>même service · pool soins</small></span>
+                <b>92</b>
+              </li>
+              <li>
+                <span class="avatar">AD</span>
+                <span><strong>A. Diallo</strong><small>disponible · pool soins</small></span>
+                <b>87</b>
+              </li>
+              <li>
+                <span class="avatar">LB</span>
+                <span><strong>L. Bernard</strong><small>disponible · pool polyvalent</small></span>
+                <b>74</b>
+              </li>
+            </ol>
+            <div class="panel-cta">Assigner</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="scene scene-flip">
+        <div class="wrap scene-grid">
+          <div class="scene-copy">
+            <p class="scene-tag">Compteurs CP/RTT, export paie, pilotage</p>
+            <h3>Le planning alimente tout le reste. <em>Automatiquement.</em></h3>
+            <p>Les compteurs CP, RTT, récupération et heures complémentaires se mettent à jour à partir du planning, année par année. Les heures complémentaires s’accumulent au-delà du contrat, pas à chaque absence. En fin de mois, les variables de paie sont mappées (rubriques, coefficients) et exportées au format Berger-Levrault SALARI’OR.</p>
+            <ul class="checks">
+              <li>Des compteurs justes, sans double saisie ni tableur parallèle</li>
+              <li>Export paie prêt à l’emploi pour votre gestionnaire</li>
+              <li>Traçabilité réglementaire complète&nbsp;: qui a fait quoi, quand</li>
+            </ul>
+          </div>
+          <div class="panel" aria-hidden="true">
+            <div class="panel-bar">
+              <span>app.planning360.fr/compteurs</span>
+              <span>2026 · S. Moreau</span>
+            </div>
+            <ul class="meters">
+              <li>
+                <div><span>CP</span><strong>18 / 25 j</strong></div>
+                <div class="bar"><i style="--w:72%"></i></div>
+              </li>
+              <li>
+                <div><span>RTT</span><strong>62 / 105 h</strong></div>
+                <div class="bar"><i style="--w:59%"></i></div>
+              </li>
+              <li>
+                <div><span>Récupération</span><strong>0 / 4 j</strong></div>
+                <div class="bar"><i style="--w:0%"></i></div>
+              </li>
+              <li>
+                <div><span>HCOMP</span><strong>12 h</strong></div>
+                <div class="bar bar-signal"><i style="--w:40%"></i></div>
+              </li>
+            </ul>
+            <p class="export-note">Rubriques + coef · export SALARI’OR prêt</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="aussi" id="aussi">
+      <div class="wrap">
+        <p class="kicker">Et aussi</p>
+        <h2>Tout ce qu’un établissement <em>attend.</em></h2>
+        <div class="also-grid">
+          <article>
+            <h3>Effectifs requis</h3>
+            <p>Fixez le minimum par service, secteur, créneau et qualification. Le tableau de bord signale le sous-effectif avant qu’il arrive en salle.</p>
+          </article>
+          <article>
+            <h3>Secteurs</h3>
+            <p>Découpez chaque service en secteurs — étages, unités protégées — et suivez la couverture réelle par créneau&nbsp;: matin, après-midi, nuit.</p>
+          </article>
+          <article>
+            <h3>Brouillon, validation, publication</h3>
+            <p>Le planning se prépare en brouillon, invisible des agents, puis se publie service par service quand tout est prêt. Les demandes d’absence suivent un circuit de validation clair&nbsp;: les managers valident, rien ne se perd.</p>
+          </article>
+          <article>
+            <h3>Rapports &amp; exports</h3>
+            <p>Heures travaillées, absences, couverture&nbsp;: des rapports prêts à présenter, et des exports pour transférer vos données entre établissements.</p>
+          </article>
+          <article>
+            <h3>5 rôles, des droits précis</h3>
+            <p>Direction (vue et validation), cadres (leurs services seulement), RH, agents. Un cadre ne planifie pas le service d’à côté.</p>
+          </article>
+          <article>
+            <h3>Journal d’audit</h3>
+            <p>Chaque création, modification et connexion est enregistrée. En cas de contrôle ou de litige, l’historique complet est là.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="kicker">FAQ</p>
+          <h2>Questions fréquentes sur le planning <em>en EHPAD.</em></h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>Combien de temps pour remplacer Excel&nbsp;?</summary>
+            <p>C’est le cas d’usage le plus fréquent. Vous définissez vos roulements (5&nbsp;jours / 2&nbsp;jours, cycles de plusieurs semaines) et le planning se génère pour tout un service en quelques minutes. Un seul planning à jour, des compteurs CP/RTT mis à jour automatiquement, un export paie prêt à l’emploi. La durée de bascule dépend de la taille de l’établissement&nbsp;: on la calibre ensemble en démo.</p>
+          </details>
+          <details>
+            <summary>Ça marche avec notre CCN et notre paie&nbsp;?</summary>
+            <p>Les contrôles natifs couvrent le Code du travail (48&nbsp;h, chevauchements, soldes, alerte 11&nbsp;h, habilitation nuit). Les spécificités CCN 51, 66 ou CCU se règlent en règles d’établissement, dans le même moteur. L’export paie part au format Berger-Levrault SALARI’OR.</p>
+          </details>
+          <details>
+            <summary>Les agents voient-ils le planning pendant que je le prépare&nbsp;?</summary>
+            <p>Non. Le planning se prépare en brouillon, visible uniquement des cadres et de la direction. Quand tout est prêt, vous le publiez service par service. Une modification après publication reste elle aussi en brouillon jusqu’à la publication suivante.</p>
+          </details>
+          <details>
+            <summary>Qui forme les cadres&nbsp;? Vous venez sur site&nbsp;?</summary>
+            <p>L’accompagnement à la mise en place est inclus. On part de vos roulements réels, pas d’un fichier d’exemple. Les modalités (visio ou sur site) se calent à la démo, selon votre établissement.</p>
+          </details>
+          <details>
+            <summary>Combien ça coûte&nbsp;?</summary>
+            <p>La tarification dépend de la taille de l’établissement et du nombre d’agents. Elle est donnée en démo, sans engagement. Pas de grille cachée&nbsp;: on regarde votre cas, puis le prix.</p>
+          </details>
+          <details>
+            <summary>Où sont hébergées les données&nbsp;?</summary>
+            <p>En France. Le traitement est conforme au RGPD. Chaque utilisateur n’accède qu’aux données que son rôle permet. Toutes les actions sont tracées dans un journal d’audit.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta-bg" aria-hidden="true"></div>
+      <div class="wrap cta-grid">
+        <div class="cta-copy">
+          <p class="eyebrow">Démonstration</p>
+          <h2>30&nbsp;minutes sur <em>votre établissement.</em></h2>
+          <p class="lede">Sans engagement. On part de vos roulements, de vos 11&nbsp;h et de vos remplacements.</p>
+          <ol class="process">
+            <li>Vous laissez vos coordonnées</li>
+            <li>On vous rappelle sous 24&nbsp;h</li>
+            <li>30&nbsp;min sur votre planning réel</li>
+          </ol>
+          <p class="cta-phone">Ou appelez-nous&nbsp;: <a href="tel:+33486804142">04&nbsp;86&nbsp;80&nbsp;41&nbsp;42</a></p>
+        </div>
+
+        <form class="demo-form" id="demoForm" action="https://formspree.io/f/xkongrzg" method="POST" novalidate>
+          <div class="field">
+            <label for="f-nom">Votre nom</label>
+            <input type="text" id="f-nom" name="nom" placeholder="Marie Dupont" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="f-etab">Votre établissement</label>
+            <input type="text" id="f-etab" name="etablissement" placeholder="EHPAD Les Tilleuls, Angers" required autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-email">Votre email professionnel</label>
+            <input type="email" id="f-email" name="email" placeholder="m.dupont@ehpad-tilleuls.fr" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="f-tel">Votre téléphone</label>
+            <input type="tel" id="f-tel" name="telephone" placeholder="06 12 34 56 78" required autocomplete="tel">
+          </div>
+          <input type="hidden" name="_subject" value="Demande de démo — planning360.fr">
+          <input type="text" name="_gotcha" class="gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn btn-signal btn-full" id="formSubmit">Réserver 30&nbsp;min — sans engagement</button>
+          <p class="form-rgpd">Vos données servent uniquement à vous recontacter au sujet de votre demande. Elles ne sont jamais transmises à des tiers. Vous pouvez demander leur suppression à tout moment.</p>
+          <p class="form-success" id="formSuccess" role="status" tabindex="-1" hidden>Demande reçue. On vous appelle sous 24&nbsp;h au numéro indiqué. Vous pouvez aussi nous joindre au <a href="tel:+33486804142">04&nbsp;86&nbsp;80&nbsp;41&nbsp;42</a>.</p>
+          <p class="form-error" id="formError" role="alert" hidden>L’envoi a échoué. Réessayez dans un instant, ou écrivez-nous à <a href="mailto:contact@open-consulting.biz">contact@open-consulting.biz</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true"><i class="m"></i><i class="a"></i><i class="n"></i></span>
+          Planning<span>360</span>
+        </p>
+        <p class="footer-tag">EHPAD Planning Pro, par Open Consulting. La gestion de planning pour les EHPAD.</p>
+      </div>
+      <div>
+        <p class="footer-label">Société</p>
+        <address>
+          Open Consulting<br>
+          207 Avenue de Peygros<br>
+          06530 Peymeinade<br>
+          <span>SIRET&nbsp;: 540&nbsp;027&nbsp;877 · RCS Grasse</span>
+        </address>
+      </div>
+      <div>
+        <p class="footer-label">Contact</p>
+        <p>
+          <a href="mailto:contact@open-consulting.biz">contact@open-consulting.biz</a><br>
+          <a href="tel:+33486804142">04&nbsp;86&nbsp;80&nbsp;41&nbsp;42</a>
+        </p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© 2026 Open Consulting — Tous droits réservés.</p>
+      <nav aria-label="Liens de pied de page">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="mentions-legales.html#donnees-personnelles">Politique de confidentialité</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
